@@ -1,0 +1,4 @@
+print("Hello World")
+git clone <your-repo-link>
+cd repo-name
+python main.py
